@@ -1,0 +1,103 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    position: relative;
+}
+
+#background {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    position: relative;
+
+    background-color: #2c2c2c;
+}
+
+#viewport {
+    width: 100%;
+    height: calc(100% - 50px);
+    top: 0%;
+    position: absolute;
+    overflow-y: scroll;
+    padding: 10px;
+    box-sizing: border-box;
+    vertical-align: bottom;
+
+    background-color: #1b1b1b00;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+#message-bar {
+    width: 100%;
+    height: 50px;
+    bottom: 0;
+    position: absolute;
+    padding: 4px;
+    box-sizing: border-box;
+
+    background-color: #131313;
+}
+
+#message-text-box {
+    width: calc(100% - 90px);
+    height: 100%;
+    left: 0;
+    padding: 4px;
+    box-sizing: border-box;
+    vertical-align: middle;
+
+    border-width: 1px;
+    border-radius: 4px;
+    border-style: solid;
+    border-color: #6e6e6e;
+
+    background-color: #181818;
+    color: #fff;
+    font-size: 100%;
+    font-family: sans-serif;
+}
+
+#send-message-button {
+    width: 80px;
+    height: 100%;
+    right: 5px;
+    box-sizing: border-box;
+    vertical-align: middle;
+
+    border-width: 1px;
+    border-radius: 4px;
+    border-style: solid;
+    border-color: #6e6e6e;
+
+    background-color: #14141b;
+    color: #fff;
+    font-size: 100%;
+    font-family: sans-serif;
+}
+
+.message-bubble {
+    width: fit-content;
+    align-self:baseline;
+
+    flex-shrink: 0;
+    margin-top: 6px;
+
+    border-width: 1px;
+    border-radius: 20px;
+    border-style: solid;
+    border-color: #6e6e6e;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 22px;
+    padding-right: 22px;
+
+    background-color: #222222;
+    color: #fff;
+    font-size: 100%;
+    font-family: sans-serif;
+    
+}
